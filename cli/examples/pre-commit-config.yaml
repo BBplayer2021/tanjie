@@ -1,0 +1,10 @@
+# 示例：复制到仓库根 .pre-commit-config.yaml
+# 本地默认 warn-only（不拦截）；CI 请用 --strict
+repos:
+  - repo: local
+    hooks:
+      - id: tanjie-static
+        name: tanjie static check
+        entry: npx --prefix cli tsx cli/src/index.ts check --staged
+        language: system
+        pass_filenames: false

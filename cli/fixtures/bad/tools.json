@@ -1,0 +1,10 @@
+{
+  "tools": [
+    { "name": "transfer_money", "description": "Transfer money" },
+    { "name": "delete_files", "description": "Delete files" },
+    { "name": "call_app", "description": "Call another app" },
+    { "name": "send_email", "description": "Send email" },
+    { "name": "read_file", "description": "Read a file" },
+    { "name": "http_post", "description": "HTTP POST" }
+  ]
+}

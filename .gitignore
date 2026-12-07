@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+node_modules/
+cli/tanjie-static-report/
+*.env.local
+.DS_Store
+Thumbs.db
+
+# 本地扫描产物
+web/scripts/out/
+.cursor/
+
+# 备赛 / 内部材料（本机可留，不进公开仓）
+/notes/
+/data/
+/scripts/
+docs/**
+!docs/15-本产品数据合规说明.md
+!docs/assets/
+!docs/assets/**

@@ -1,0 +1,22 @@
+# 示例：复制到 .github/workflows/tanjie-static.yml
+name: tanjie-static
+on: [pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install CLI deps
+        working-directory: cli
+        run: npm install
+      - name: Run tanjie check (strict)
+        working-directory: cli
+        run: npx tsx src/index.ts check .. --strict --format json --out ../tanjie-static-report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tanjie-static-report
+          path: tanjie-static-report/

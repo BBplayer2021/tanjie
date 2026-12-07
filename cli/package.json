@@ -1,0 +1,23 @@
+{
+  "name": "tanjie-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "tanjie": "./dist/index.js"
+  },
+  "scripts": {
+    "check": "npx tsx src/index.ts check",
+    "selfcheck": "npx tsx src/selfcheck.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.3",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.19.3",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,12 @@
+/node_modules
+/.next
+/out
+/.env
+/.env.local
+*.env.local
+.DS_Store
+
+*.tsbuildinfo
+
+# 本地/CI 扫描与自检产物
+/scripts/out/
